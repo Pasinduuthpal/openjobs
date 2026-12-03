@@ -7,7 +7,7 @@
   <title>OpenRoles — Static Job Board</title>
   <meta name="description"
     content="Browse active full-time, part-time, contract, and remote job openings indexed directly for Google for Jobs.">
-  <link rel="canonical" href="https://YOUR_DOMAIN.com/">
+  <link rel="canonical" href="https://openroles-remote.web.app/">
   <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -18,7 +18,7 @@
     <div class="container site-header-inner">
       <div class="brand">
         <a href="index.html" class="brand-name">OpenRoles</a>
-        <p class="brand-tagline">Fast, zero-bloat job openings structured for Google for Jobs.</p>
+        <p class="brand-tagline">Fast, zero-bloat job openings.</p>
       </div>
     </div>
   </header>
@@ -33,6 +33,7 @@
       <div class="search-row">
         <div class="search-field">
           <label for="job-search" class="field-label">Search roles or companies</label>
+          <input type="search" id="job-search" name="q"
             placeholder="e.g. Software Engineer, Data Scientist, Mercor, micro1" autocomplete="off">
         </div>
 
@@ -125,6 +126,7 @@
           </article>
         </li>
 
+        <li class="job-card" data-title="Software Engineer" data-company="micro1" data-location="Remote"
           data-type="Contract" data-remote="true" data-valid-through="2027-02-03T23:59">
           <article class="job-card-inner">
             <div class="job-card-top">
@@ -361,7 +363,10 @@
           </article>
         </li>
 
+        <li class="job-card"
           data-title="Quantum Computing (Algorithms, Error Correction, Circuits &amp; Control) (Must own MacBook)"
+          data-company="Mercor" data-location="Remote" data-type="Part-time" data-remote="true"
+          data-valid-through="2027-02-03T23:59">
           <article class="job-card-inner">
             <div class="job-card-top">
               <div class="job-badges">
@@ -459,7 +464,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 OpenRoles Static Job Board. Structured for Google for Jobs.</p>
+      <p>&copy; 2026 OpenRoles Static Job Board.</p>
     </div>
   </footer>
 

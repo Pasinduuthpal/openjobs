@@ -15,7 +15,7 @@ jobs:
   sitemap-and-index:
     runs-on: ubuntu-latest
     env:
-      SITE_URL: https://YOUR_DOMAIN.com
+      SITE_URL: https://openroles-remote.web.app
 
     steps:
       - name: Checkout repository

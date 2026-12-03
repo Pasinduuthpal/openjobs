@@ -1,16 +1,20 @@
 {
   "hosting": {
-    "public": "public",
+    "site": "openroles-remote",
+    "public": ".",
     "ignore": [
       "firebase.json",
+      ".firebaserc",
       "**/.*",
-      "**/node_modules/**"
-    ],
-    "rewrites": [
-      {
-        "source": "**",
-        "destination": "/index.html"
-      }
+      "**/node_modules/**",
+      "scripts/**",
+      "package.json",
+      "package-lock.json",
+      "README.md",
+      "instructions.md",
+      "projectspecs.md",
+      "jobs.md",
+      "service_account.json"
     ]
   }
 }

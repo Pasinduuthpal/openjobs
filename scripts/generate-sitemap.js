@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const DEFAULT_SITE_URL = 'https://YOUR_DOMAIN.com';
+const DEFAULT_SITE_URL = 'https://openroles-remote.web.app';
 const siteUrl = (process.env.SITE_URL || DEFAULT_SITE_URL).replace(/\/+$/, '');
 
 const rootDir = path.resolve(__dirname, '..');
