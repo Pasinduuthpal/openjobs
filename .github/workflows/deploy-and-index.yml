@@ -1,0 +1,89 @@
+name: Update Sitemap and Notify Google Indexing API
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'jobs/**'
+      - 'index.html'
+
+permissions:
+  contents: write
+
+jobs:
+  sitemap-and-index:
+    runs-on: ubuntu-latest
+    env:
+      SITE_URL: https://YOUR_DOMAIN.com
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Detect changed job files
+        id: diff
+        run: |
+          UPDATED_FILES=$(git diff --name-status HEAD~1 HEAD -- jobs/ | awk '$1 ~ /^[AM]$/ && $2 ~ /\.html$/ {print $2}')
+          DELETED_FILES=$(git diff --name-status HEAD~1 HEAD -- jobs/ | awk '$1 == "D" && $2 ~ /\.html$/ {print $2}')
+
+          UPDATED_URLS=""
+          for f in $UPDATED_FILES; do
+            UPDATED_URLS="${UPDATED_URLS:+${UPDATED_URLS},}${SITE_URL}/${f}"
+          done
+
+          DELETED_URLS=""
+          for f in $DELETED_FILES; do
+            DELETED_URLS="${DELETED_URLS:+${DELETED_URLS},}${SITE_URL}/${f}"
+          done
+
+          echo "updated_urls=${UPDATED_URLS}" >> "$GITHUB_OUTPUT"
+          echo "deleted_urls=${DELETED_URLS}" >> "$GITHUB_OUTPUT"
+
+      - name: Generate sitemap.xml
+        run: node scripts/generate-sitemap.js
+
+      - name: Commit updated sitemap.xml
+        run: |
+          if ! git diff --quiet -- sitemap.xml; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add sitemap.xml
+            git commit -m "chore: update sitemap.xml [skip ci]"
+            git push
+          else
+            echo "sitemap.xml is unchanged."
+          fi
+
+      - name: Write Google Service Account credentials
+        if: ${{ secrets.GOOGLE_INDEXING_KEY != '' && (steps.diff.outputs.updated_urls != '' || steps.diff.outputs.deleted_urls != '') }}
+        env:
+          GOOGLE_INDEXING_KEY: ${{ secrets.GOOGLE_INDEXING_KEY }}
+        run: printf '%s' "$GOOGLE_INDEXING_KEY" > service_account.json
+
+      - name: Notify Google Indexing API
+        if: ${{ secrets.GOOGLE_INDEXING_KEY != '' && (steps.diff.outputs.updated_urls != '' || steps.diff.outputs.deleted_urls != '') }}
+        run: |
+          ARGS=()
+          if [ -n "${{ steps.diff.outputs.updated_urls }}" ]; then
+            ARGS+=(--updated "${{ steps.diff.outputs.updated_urls }}")
+          fi
+          if [ -n "${{ steps.diff.outputs.deleted_urls }}" ]; then
+            ARGS+=(--deleted "${{ steps.diff.outputs.deleted_urls }}")
+          fi
+          node scripts/index-jobs.js "${ARGS[@]}"
+
+      - name: Clean up credentials
+        if: always()
+        run: rm -f service_account.json

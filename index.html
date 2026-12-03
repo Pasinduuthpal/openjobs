@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenRoles — Static Job Board</title>
+  <meta name="description"
+    content="Browse active full-time, part-time, contract, and remote job openings indexed directly for Google for Jobs.">
+  <link rel="canonical" href="https://YOUR_DOMAIN.com/">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <div class="brand">
+        <a href="index.html" class="brand-name">OpenRoles</a>
+        <p class="brand-tagline">Fast, zero-bloat job openings structured for Google for Jobs.</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-layout" tabindex="-1">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">Active Job Openings</h1>
+      <p class="hero-subtitle">Direct links to verified roles. No login walls, no tracking—just open positions.</p>
+    </section>
+
+    <search class="search-panel" aria-label="Filter job listings">
+      <div class="search-row">
+        <div class="search-field">
+          <label for="job-search" class="field-label">Search roles or companies</label>
+            placeholder="e.g. Software Engineer, Data Scientist, Mercor, micro1" autocomplete="off">
+        </div>
+
+        <div class="location-field">
+          <label for="location-filter" class="field-label">Location</label>
+          <select id="location-filter" name="location">
+            <option value="all">All Locations</option>
+            <option value="Remote">Remote</option>
+            <option value="Washington, DC">Washington, DC</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-group" role="group" aria-label="Filter by employment type or work mode">
+        <span class="filter-group-label" aria-hidden="true">Filter:</span>
+        <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-pill" data-filter="Full-time" aria-pressed="false">Full-time</button>
+        <button type="button" class="filter-pill" data-filter="Part-time" aria-pressed="false">Part-time</button>
+        <button type="button" class="filter-pill" data-filter="Contract" aria-pressed="false">Contract</button>
+        <button type="button" class="filter-pill" data-filter="Remote" aria-pressed="false">Remote</button>
+      </div>
+    </search>
+
+    <section class="jobs-section" aria-labelledby="jobs-heading">
+      <div class="jobs-toolbar">
+        <h2 id="jobs-heading" class="visually-hidden">Job Listings</h2>
+        <p id="results-status" class="results-status" aria-live="polite">Showing 13 active jobs</p>
+      </div>
+
+      <ul id="job-list" class="job-list">
+        <li class="job-card" data-title="Member of Technical Staff, Model Training (post-training research)"
+          data-company="micro1" data-location="Remote" data-type="Full-time" data-remote="true"
+          data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Full-time</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/mts-model-training-post-training-research.html" class="job-card-link">Member of Technical
+                Staff, Model Training (post-training research)</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Remote</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$600K – $1.8M / yr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="Member of Technical Staff, Model Training (applied research)"
+          data-company="micro1" data-location="Remote" data-type="Full-time" data-remote="true"
+          data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Full-time</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/mts-model-training-applied-research.html" class="job-card-link">Member of Technical Staff,
+                Model Training (applied research)</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Remote</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$600K – $1.8M / yr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+          data-type="Contract" data-remote="true" data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Contract</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/software-engineer-micro1.html" class="job-card-link">Software Engineer</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Remote</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$240 – $280 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="Data Scientist" data-company="micro1" data-location="Remote"
+          data-type="Contract" data-remote="true" data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Contract</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/data-scientist-micro1.html" class="job-card-link">Data Scientist</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Remote</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$240 – $280 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="Insurance Claims Expert, Liability and Property" data-company="micro1"
+          data-location="Remote" data-type="Contract" data-remote="true" data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Contract</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/insurance-claims-expert-liability-property.html" class="job-card-link">Insurance Claims
+                Expert, Liability and Property</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Remote (US-based)</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$20 – $60 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="Sr. Full-Stack Software Engineer" data-company="micro1" data-location="Remote"
+          data-type="Contract" data-remote="true" data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Contract</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/sr-full-stack-software-engineer.html" class="job-card-link">Sr. Full-Stack Software
+                Engineer</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Global, fully remote</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$50 – $100 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="Senior Electronics Quality Engineer" data-company="micro1"
+          data-location="Remote" data-type="Contract" data-remote="true" data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Contract</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/senior-electronics-quality-engineer.html" class="job-card-link">Senior Electronics Quality
+                Engineer</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Global, fully remote</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$40 – $60 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="QA &amp; Source Inspection" data-company="micro1" data-location="Remote"
+          data-type="Contract" data-remote="true" data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Contract</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/qa-and-source-inspection.html" class="job-card-link">QA &amp; Source Inspection</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Global, fully remote</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$40 – $60 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="Federal Cybersecurity Specialist (ISSO/ISSM)" data-company="micro1"
+          data-location="Remote" data-type="Contract" data-remote="true" data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Contract</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/federal-cybersecurity-specialist-isso-issm.html" class="job-card-link">Federal Cybersecurity
+                Specialist (ISSO/ISSM)</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Remote (US-based only)</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$50 – $90 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="Senior Forward Deployed Engineer, U.S. Government" data-company="micro1"
+          data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Full-time</span>
+                <span class="badge badge-onsite">Hybrid</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/senior-forward-deployed-engineer-us-government.html" class="job-card-link">Senior Forward
+                Deployed Engineer, U.S. Government</a>
+            </h3>
+            <p class="job-card-company">micro1</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Greater Washington DC area</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$40 – $60 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+          data-title="Quantum Computing (Algorithms, Error Correction, Circuits &amp; Control) (Must own MacBook)"
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Part-time</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/quantum-computing-macbook-mercor.html" class="job-card-link">Quantum Computing (Algorithms,
+                Error Correction, Circuits &amp; Control) (Must own MacBook)</a>
+            </h3>
+            <p class="job-card-company">Mercor</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Remote</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$40 – $140 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="Cybersecurity &amp; Reverse Engineering (Must own MacBook)"
+          data-company="Mercor" data-location="Remote" data-type="Part-time" data-remote="true"
+          data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Part-time</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/cybersecurity-reverse-engineering-macbook-mercor.html" class="job-card-link">Cybersecurity
+                &amp; Reverse Engineering (Must own MacBook)</a>
+            </h3>
+            <p class="job-card-company">Mercor</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Remote</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$40 – $140 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+
+        <li class="job-card" data-title="Data Science Experts" data-company="Mercor" data-location="Remote"
+          data-type="Contract" data-remote="true" data-valid-through="2027-02-03T23:59">
+          <article class="job-card-inner">
+            <div class="job-card-top">
+              <div class="job-badges">
+                <span class="badge badge-type">Contract</span>
+                <span class="badge badge-remote">Remote</span>
+              </div>
+              <time class="job-date" datetime="2026-12-03">Posted Dec 3, 2026</time>
+            </div>
+
+            <h3 class="job-card-title">
+              <a href="jobs/data-science-experts-mercor.html" class="job-card-link">Data Science Experts</a>
+            </h3>
+            <p class="job-card-company">Mercor</p>
+
+            <dl class="job-card-meta">
+              <div>
+                <dt class="visually-hidden">Location</dt>
+                <dd>Remote (US-based)</dd>
+              </div>
+              <div>
+                <dt class="visually-hidden">Salary</dt>
+                <dd>$120 / hr</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+      </ul>
+
+      <p id="empty-state" class="empty-state" hidden>
+        No matching active jobs found. Try clearing your search or selecting another filter.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 OpenRoles Static Job Board. Structured for Google for Jobs.</p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const searchInput = document.getElementById('job-search');
+      const locationSelect = document.getElementById('location-filter');
+      const filterPills = Array.from(document.querySelectorAll('.filter-pill'));
+      const jobCards = Array.from(document.querySelectorAll('.job-card'));
+      const resultsStatus = document.getElementById('results-status');
+      const emptyState = document.getElementById('empty-state');
+
+      let activeTypeFilter = 'all';
+      let announceTimer = null;
+
+      // Mark and hide jobs whose validThrough timestamp has passed.
+      const now = Date.now();
+      for (const card of jobCards) {
+        const validThrough = card.dataset.validThrough;
+        if (validThrough) {
+          const expiryTime = Date.parse(validThrough);
+          if (!Number.isNaN(expiryTime) && now > expiryTime) {
+            card.dataset.expired = 'true';
+            card.hidden = true;
+          }
+        }
+      }
+
+      function applyFilters() {
+        const query = searchInput.value.trim().toLowerCase();
+        const selectedLocation = locationSelect.value;
+        let visibleCount = 0;
+
+        for (const card of jobCards) {
+          if (card.dataset.expired === 'true') {
+            card.hidden = true;
+            continue;
+          }
+
+          const title = (card.dataset.title || '').toLowerCase();
+          const company = (card.dataset.company || '').toLowerCase();
+          const location = card.dataset.location || '';
+          const type = card.dataset.type || '';
+          const isRemote = card.dataset.remote === 'true';
+
+          const matchesQuery =
+            query === '' ||
+            title.includes(query) ||
+            company.includes(query) ||
+            location.toLowerCase().includes(query) ||
+            type.toLowerCase().includes(query);
+
+          const matchesLocation =
+            selectedLocation === 'all' ||
+            location.toLowerCase() === selectedLocation.toLowerCase();
+
+          const matchesType =
+            activeTypeFilter === 'all' ||
+            (activeTypeFilter === 'Remote' ? isRemote : type === activeTypeFilter);
+
+          const isVisible = matchesQuery && matchesLocation && matchesType;
+          card.hidden = !isVisible;
+          if (isVisible) {
+            visibleCount += 1;
+          }
+        }
+
+        emptyState.hidden = visibleCount > 0;
+
+        clearTimeout(announceTimer);
+        announceTimer = setTimeout(() => {
+          resultsStatus.textContent =
+            visibleCount === 1
+              ? 'Showing 1 active job'
+              : `Showing ${visibleCount} active jobs`;
+        }, 150);
+      }
+
+      searchInput.addEventListener('input', applyFilters);
+      locationSelect.addEventListener('change', applyFilters);
+
+      for (const pill of filterPills) {
+        pill.addEventListener('click', () => {
+          activeTypeFilter = pill.dataset.filter || 'all';
+          for (const btn of filterPills) {
+            btn.setAttribute('aria-pressed', String(btn === pill));
+          }
+          applyFilters();
+        });
+      }
+
+      applyFilters();
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "static-google-for-jobs-board",
+  "version": "1.0.0",
+  "description": "Zero-dependency static job board structured for Google for Jobs with automated sitemap generation and Google Indexing API notifications.",
+  "private": true,
+  "scripts": {
+    "generate-sitemap": "node scripts/generate-sitemap.js",
+    "index-jobs": "node scripts/index-jobs.js"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
